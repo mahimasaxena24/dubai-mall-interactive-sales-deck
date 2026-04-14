@@ -48,7 +48,7 @@ export const finalActions = ['Start Partnership', 'Schedule a Call'];
 export const eventsModule = {
   media: {
     title: 'Dubai Mall Events Module',
-    youtubeId: '1XnYjReHyT0',
+    videoSrc: '/videos/expandable-events-module.mp4',
     poster:
       'https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&q=80',
   },
@@ -130,7 +130,7 @@ export const deckSections = [
     description: "Where brands become experiences. A cinematic gateway into one of the world's most magnetic retail, dining, entertainment, and event ecosystems.",
     media: {
       title: 'Dubai Mall Opening',
-      youtubeId: '1XnYjReHyT0',
+      videoSrc: '/videos/opening.mp4',
       poster:
         'https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1600&q=80',
     },
@@ -143,7 +143,7 @@ export const deckSections = [
     description: 'When brands need scale, prestige, and cultural visibility in one address, this is where strategy becomes presence.',
     media: {
       title: 'Dubai Skyline',
-      youtubeId: '1bINSyjePrI',
+      videoSrc: '/videos/why-this-property.mp4',
       poster:
         'https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=1600&q=80',
     },
@@ -188,7 +188,7 @@ export const deckSections = [
     description: 'Global flagships, destination stores, and category-defining names use The Dubai Mall to shape perception, not just sales.',
     media: {
       title: 'Retail Power',
-      youtubeId: 'V_F_yyMw6zk',
+      videoSrc: '/videos/retail-power.mp4',
       poster:
         'https://images.unsplash.com/photo-1507914372368-b2b085b925a1?auto=format&fit=crop&w=1600&q=80',
     },
@@ -223,7 +223,7 @@ export const deckSections = [
     description: 'Fashion Avenue transforms retail into hospitality-grade ceremony, wrapped in architecture, art, and five-star service.',
     media: {
       title: 'Fashion Avenue',
-      youtubeId: 'MdBDK8n_0-o',
+      videoSrc: '/videos/luxury-experience.mp4',
       poster:
         'https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80',
     },
@@ -289,7 +289,7 @@ export const deckSections = [
     description: 'This is not food court logic. It is a choreography of fountain views, social rituals, and lifestyle moments that extend the visit.',
     media: {
       title: 'Dining and Lifestyle',
-      youtubeId: 'aaa7iB-Bk_I',
+      videoSrc: '/videos/dining-lifestyle.mp4',
       poster:
         'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80',
     },
@@ -319,7 +319,7 @@ export const deckSections = [
     description: 'The Dubai Mall captures audiences through spectacle, family appeal, tech-fuelled attractions, and world-class leisure anchors.',
     media: {
       title: 'Attractions',
-      youtubeId: 'zA1bzDdcft8',
+      videoSrc: '/videos/attractions-entertainment.mp4',
       poster:
         'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80',
     },
@@ -358,7 +358,7 @@ export const deckSections = [
     description: 'Campaigns, launches, seasonal programs, and public experiences belong here because the property already carries the audience.',
     media: {
       title: 'Events and Platform',
-      youtubeId: '1bINSyjePrI',
+      videoSrc: '/videos/events-platform.mp4',
       poster: '',
     },
     timeline: [
@@ -405,7 +405,7 @@ export const deckSections = [
     description: 'Whether you lease, sponsor, or stage experiences, the property offers a platform where prestige and commercial value reinforce each other.',
     media: {
       title: 'Business Opportunities',
-      youtubeId: 'D4W9UPc5arw',
+      videoSrc: '/videos/business-opportunities.mp4',
       poster:
         'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1600&q=80',
     },
@@ -418,7 +418,7 @@ export const deckSections = [
     description: 'The deck supports modular expansion for partners who want more detail on events, leasing, sponsorship packages, or audience mechanics.',
     media: {
       title: 'Expandable Module',
-      youtubeId: 'cNutP2xe3QQ',
+      videoSrc: '/videos/expandable-events-module.mp4',
       poster:
         'https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1600&q=80',
     },
