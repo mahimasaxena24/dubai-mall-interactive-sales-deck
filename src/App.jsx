@@ -705,9 +705,13 @@ function EventsDrawer({ onClose }) {
 
 function VideoLayer({ media, priority = false }) {
   const [ready, setReady] = useState(priority);
+  const [playlistIndex, setPlaylistIndex] = useState(0);
   const wrapperRef = useRef(null);
   const hasPoster = Boolean(media.poster);
-  const hasVideo = Boolean(media.youtubeId || media.videoSrc);
+  const playlist = media.playlist || [];
+  const activeVideoSrc =
+    playlist.length > 0 ? playlist[playlistIndex % playlist.length] : media.videoSrc;
+  const hasVideo = Boolean(media.youtubeId || activeVideoSrc);
 
   useEffect(() => {
     if (priority || !hasVideo) return undefined;
@@ -749,15 +753,21 @@ function VideoLayer({ media, priority = false }) {
           loading="lazy"
         />
       )}
-      {ready && media.videoSrc && (
+      {ready && activeVideoSrc && (
         <video
           className="absolute inset-0 h-full w-full scale-[1.04] object-cover opacity-80"
-          src={media.videoSrc}
+          key={activeVideoSrc}
+          src={activeVideoSrc}
           autoPlay
           muted
-          loop
           playsInline
           preload="metadata"
+          onEnded={() => {
+            if (playlist.length > 1) {
+              setPlaylistIndex((current) => (current + 1) % playlist.length);
+            }
+          }}
+          loop={playlist.length <= 1}
         />
       )}
     </div>

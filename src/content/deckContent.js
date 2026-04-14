@@ -143,7 +143,11 @@ export const deckSections = [
     description: 'When brands need scale, prestige, and cultural visibility in one address, this is where strategy becomes presence.',
     media: {
       title: 'Dubai Skyline',
-      videoSrc: '/videos/why-this-property.mp4',
+      playlist: [
+        '/videos/why-this-property-1.mp4',
+        '/videos/why-this-property-2.mp4',
+        '/videos/why-this-property-3.mp4',
+      ],
       poster:
         'https://images.unsplash.com/photo-1486299267070-83823f5448dd?auto=format&fit=crop&w=1600&q=80',
     },
